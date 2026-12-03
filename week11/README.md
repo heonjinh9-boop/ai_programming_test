@@ -46,6 +46,6 @@ pytest test_load_scores.py --cov=load_scores --cov-report=term-missing
 - AI를 쓴 곳 : STEP 3 비교 실험(코드·명세·버그 코드 기반 AI 테스트 생성 및 비교)과 pytest 문법 확인
 - 내가 직접 판단한 것 : 명세서 6칸 기반 8개 테스트 케이스 설계 및 test_load_scores.py 직접 작성, 커버리지 미실행 줄(55~56번 줄) 분석 후 빈 이름 테스트 추가, 3회 분할 커밋 및 README 작성
 
-## 라이선스사기용S
+## 라이선스
 
 MIT License (LICENSE 파일 참고)
