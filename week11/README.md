@@ -50,6 +50,8 @@ pytest test_load_scores.py --cov=load_scores --cov-report=term-missing
 
 MIT License LICENSE 파일 참고
 
+week12
+
 ## 데이터
 - **파일명 및 출처:** `week12/scores_2026.csv` (12주차 실습 배포 데이터)
 - **크기 및 인코딩:** 원본 114행 5열 → 정제 후 100행 5열 (UTF-8)
