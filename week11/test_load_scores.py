@@ -47,3 +47,4 @@ def test_점수_경계값(tmp_path, 점수, 유효한가):
     p.write_text(f"name,score\n테스트,{점수}\n", encoding="utf-8")
     kept, skipped = load_scores(p)
     assert (len(kept) == 1) == 유효한가
+    사기용
