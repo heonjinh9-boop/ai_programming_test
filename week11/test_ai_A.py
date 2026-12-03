@@ -106,3 +106,4 @@ def test_load_scores_supports_utf8_bom(tmp_path):
 def test_load_scores_raises_for_missing_file(tmp_path):
 	with pytest.raises(FileNotFoundError):
 		load_scores(tmp_path / "missing.csv")
+s

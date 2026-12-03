@@ -1,4 +1,4 @@
-import pytest
+simport pytest
 
 from ai_B import load_scores
 
